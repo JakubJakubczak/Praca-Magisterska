@@ -1,0 +1,16 @@
+{
+  "total_records": 198454,
+  "num_cells": 1193,
+  "mean_records_per_cell": 166.34870075440068,
+  "median_records_per_cell": 100.0,
+  "std_records_per_cell": 220.66013478718915,
+  "min_records_per_cell": 30,
+  "max_records_per_cell": 3248,
+  "imbalance_ratio": 108.26666666666667,
+  "coefficient_of_variation": 1.326491483170491,
+  "gini_coefficient": 0.4983346667898767,
+  "herfindahl_index": 0.0023119067349910163,
+  "percent_cells_below_avg": 71.83570829840737,
+  "top_10pct_cells_hold_pct_records": 40.37006056819212,
+  "top_20pct_cells_hold_pct_records": 55.795297650841
+}

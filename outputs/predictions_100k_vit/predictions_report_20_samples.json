@@ -1,0 +1,8 @@
+{
+  "num_samples": 20,
+  "top1_accuracy": 0.0,
+  "avg_error_km": 1208.087747928558,
+  "median_error_km": 131.9385775408876,
+  "min_error_km": 9.407865577470302,
+  "max_error_km": 7820.372809857541
+}

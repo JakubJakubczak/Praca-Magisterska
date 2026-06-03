@@ -1,0 +1,109 @@
+{
+  "input": {
+    "image_root": "C:\\Users\\Jakub\\Desktop\\master_thesis_code\\datasets\\osv5m_subset\\images\\train",
+    "num_images_discovered": 200000,
+    "num_images_processed": 200000,
+    "num_images_skipped": 0,
+    "sample_pixels_per_image": 5000
+  },
+  "lightness": {
+    "per_image_mean": {
+      "count": 200000,
+      "mean": 0.45743075013160706,
+      "std": 0.08562784641981125,
+      "min": 0.16061608493328094,
+      "p01": 0.24972783029079437,
+      "p05": 0.31669607758522034,
+      "p25": 0.403744637966156,
+      "median": 0.4578515887260437,
+      "p75": 0.5094751715660095,
+      "p95": 0.5990123152732849,
+      "p99": 0.6755707859992981,
+      "max": 0.9850980639457703
+    },
+    "sampled_pixel_lightness": {
+      "count": 1000000000,
+      "mean": 0.45743072032928467,
+      "std": 0.26232483983039856,
+      "min": 0.0,
+      "p01": 0.027450980618596077,
+      "p05": 0.08235294371843338,
+      "p25": 0.23333334922790527,
+      "median": 0.42941176891326904,
+      "p75": 0.6705882549285889,
+      "p95": 0.9098039269447327,
+      "p99": 1.0,
+      "max": 1.0
+    },
+    "image_lightness_classes": {
+      "counts": {
+        "dark": 13333,
+        "balanced": 183883,
+        "bright": 2784
+      },
+      "ratios": {
+        "dark": 0.066665,
+        "balanced": 0.919415,
+        "bright": 0.01392
+      }
+    }
+  },
+  "dominant_colors": {
+    "by_image": {
+      "counts": {
+        "black": 11034,
+        "gray": 89879,
+        "white": 2479,
+        "red": 334,
+        "orange": 12335,
+        "yellow": 3294,
+        "green": 17670,
+        "cyan": 10706,
+        "blue": 51864,
+        "purple": 172,
+        "magenta": 233
+      },
+      "ratios": {
+        "black": 0.05517,
+        "gray": 0.449395,
+        "white": 0.012395,
+        "red": 0.00167,
+        "orange": 0.061675,
+        "yellow": 0.01647,
+        "green": 0.08835,
+        "cyan": 0.05353,
+        "blue": 0.25932,
+        "purple": 0.00086,
+        "magenta": 0.001165
+      }
+    },
+    "by_sampled_pixels": {
+      "counts": {
+        "black": 99724553,
+        "gray": 323750007,
+        "white": 54393581,
+        "red": 8978065,
+        "orange": 81587802,
+        "yellow": 53433344,
+        "green": 106263861,
+        "cyan": 69030887,
+        "blue": 197766982,
+        "purple": 2103712,
+        "magenta": 2967206
+      },
+      "ratios": {
+        "black": 0.099724553,
+        "gray": 0.323750007,
+        "white": 0.054393581,
+        "red": 0.008978065,
+        "orange": 0.081587802,
+        "yellow": 0.053433344,
+        "green": 0.106263861,
+        "cyan": 0.069030887,
+        "blue": 0.197766982,
+        "purple": 0.002103712,
+        "magenta": 0.002967206
+      }
+    }
+  }
+}

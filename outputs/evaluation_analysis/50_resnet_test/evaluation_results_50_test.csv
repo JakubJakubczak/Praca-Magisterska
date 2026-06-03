@@ -1,0 +1,12 @@
+true_class,pred_class,top1_error_km,top5_error_km,true_lat,true_lon,top1_within_street,top5_within_street,top1_within_city,top5_within_city,top1_within_region,top5_within_region,top1_within_country,top5_within_country,top1_within_continent,top5_within_continent
+2269,2214,1312.312203085719,409.9400529251754,65.633360688607,-23.921298994449,False,False,False,False,False,False,False,True,True,True
+276,2618,16511.458160183745,16511.458160183745,43.215215674962245,6.60375785585256,False,False,False,False,False,False,False,False,False,False
+2301,2214,6686.8018149565,1048.3910200267903,45.77531560502722,-111.7596279413644,False,False,False,False,False,False,False,False,False,True
+2667,579,6918.317660363666,6918.317660363666,32.738409721,-16.736355041208,False,False,False,False,False,False,False,False,False,False
+927,2214,1177.9075048331176,1177.9075048331176,59.446482188127,16.468815754746,False,False,False,False,False,False,False,False,True,True
+946,776,2236.8079267360185,1516.497696121761,59.70155498835,18.405965996339,False,False,False,False,False,False,False,False,True,True
+995,2214,1509.7523894089588,1509.7523894089588,65.1811438888889,21.0728125,False,False,False,False,False,False,False,False,True,True
+2790,2766,8968.127598804527,1358.3467781498412,21.297856078713306,-102.13265036783947,False,False,False,False,False,False,False,False,False,True
+486,487,402.31584577562205,270.807666024884,14.457077278839,100.05728760479,False,False,False,False,False,False,True,True,True,True
+3062,2093,6341.783080415268,1746.8945599534113,36.215550559107,-91.215010806372,False,False,False,False,False,False,False,False,False,True
+2004,2214,1094.062688821088,1094.062688821088,49.1230042904,2.0075929936525,False,False,False,False,False,False,False,False,True,True

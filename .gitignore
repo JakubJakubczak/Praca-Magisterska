@@ -1,0 +1,10 @@
+.idea
+.venv
+src/__pycache__/
+*__pycache__
+__pycache__/
+/datasets/osv5m/
+/datasets/osv5m_subset/
+/datasets/selected_data/
+*.html
+/models/
